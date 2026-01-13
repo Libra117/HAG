@@ -1,0 +1,97 @@
+{
+  "theme": "What's History",
+  "total_users": 71,
+  "field_distribution": {
+    "gender": {
+      "Male": 33,
+      "Female": 38
+    },
+    "age": {
+      "47": 2,
+      "39": 4,
+      "25": 4,
+      "31": 7,
+      "35": 7,
+      "40": 4,
+      "36": 5,
+      "43": 4,
+      "32": 4,
+      "38": 7,
+      "44": 5,
+      "26": 1,
+      "27": 2,
+      "28": 3,
+      "34": 5,
+      "42": 2,
+      "37": 1,
+      "41": 2,
+      "29": 2
+    },
+    "education": {
+      "Doctoral or equivalent (ISCED 8)": 39,
+      "Bachelor or equivalent (ISCED 6)": 16,
+      "Master or equivalent (ISCED 7)": 16
+    },
+    "country": {
+      "United States": 47,
+      "Great Britain": 13,
+      "Germany": 1,
+      "Greece": 1,
+      "Mexico": 1,
+      "Australia": 2,
+      "Iran": 1,
+      "Canada": 3,
+      "Indonesia": 1,
+      "Ukraine": 1
+    },
+    "language": {
+      "English": 68,
+      "Greek, Modern": 1,
+      "Spanish; Castilian": 1,
+      "French": 1
+    },
+    "marital_status": {
+      "Married": 23,
+      "Single": 48
+    },
+    "occupation": {
+      "Professional and technical (for example: doctor, teacher, engineer, artist, accountant, nurse)": 71
+    },
+    "financial_status": {
+      "Save money": 71
+    },
+    "social_class": {
+      "Upper middle class": 59,
+      "Lower middle class": 12
+    },
+    "income_level": {
+      "8.0": 15,
+      "5.0": 6,
+      "9.0": 16,
+      "6.0": 9,
+      "10.0": 17,
+      "7.0": 5,
+      "4.0": 3
+    },
+    "religion": {
+      "Do not belong to a denomination": 66,
+      "Orthodox (Russian/Greek/etc.)": 1,
+      "Roman Catholic": 1,
+      "Hindu": 1,
+      "Other Christian (Evangelical/Pentecostal/Fee church/etc.)": 1,
+      "Jew": 1
+    },
+    "ethnicity": {
+      "US: White, non-Hispanic": 46,
+      "GB: English / Welsh / Scottish / Northern Irish / British": 15,
+      "GR: Caucasian white": 1,
+      "VE: Mestizo / Light brown": 1,
+      "AU: European": 1,
+      "CA: Caucasian (White)": 3,
+      "AD: South Asian (Indian, Pakistani..)": 1,
+      "AU: Southeast Asian: Thai, Vietnamese, Malaysian, etc": 1,
+      "US: Black, Non-Hispanic": 1,
+      "AD: Caucasian white": 1
+    }
+  }
+}

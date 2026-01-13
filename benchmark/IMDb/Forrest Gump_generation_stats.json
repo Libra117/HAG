@@ -1,0 +1,147 @@
+{
+  "theme": "Forrest Gump",
+  "total_users": 497,
+  "field_distribution": {
+    "gender": {
+      "Female": 72,
+      "Male": 425
+    },
+    "age": {
+      "25": 29,
+      "27": 24,
+      "40": 20,
+      "42": 19,
+      "32": 24,
+      "39": 19,
+      "44": 17,
+      "48": 5,
+      "34": 22,
+      "30": 21,
+      "26": 22,
+      "38": 24,
+      "41": 17,
+      "47": 4,
+      "28": 19,
+      "43": 22,
+      "52": 4,
+      "36": 21,
+      "29": 21,
+      "46": 4,
+      "33": 22,
+      "45": 3,
+      "31": 27,
+      "51": 6,
+      "35": 23,
+      "37": 26,
+      "55": 1,
+      "49": 2,
+      "70": 1,
+      "53": 5,
+      "18": 2,
+      "20": 2,
+      "54": 3,
+      "16": 3,
+      "19": 3,
+      "24": 1,
+      "87": 1,
+      "81": 1,
+      "23": 1,
+      "57": 1,
+      "21": 2,
+      "22": 1,
+      "79": 1,
+      "68": 1
+    },
+    "education": {
+      "Bachelor or equivalent (ISCED 6)": 422,
+      "Master or equivalent (ISCED 7)": 30,
+      "Upper secondary education (ISCED 3)": 44,
+      "Doctoral or equivalent (ISCED 8)": 1
+    },
+    "country": {
+      "United States": 485,
+      "Indonesia": 1,
+      "Great Britain": 3,
+      "Argentina": 1,
+      "Canada": 1,
+      "Romania": 1,
+      "Bangladesh": 1,
+      "Iran": 1,
+      "Vietnam": 1,
+      "Brazil": 1,
+      "Australia": 1
+    },
+    "language": {
+      "English": 491,
+      "Spanish; Castilian": 1,
+      "Romanian, Moldavian, Moldovan": 1,
+      "Bengali; Bangla": 1,
+      "Persian; Farsi; Dari": 1,
+      "Vietnamese": 1,
+      "Portuguese": 1
+    },
+    "marital_status": {
+      "Single": 277,
+      "Married": 218,
+      "Separated": 1,
+      "Living together as married": 1
+    },
+    "occupation": {
+      "Professional and technical (for example: doctor, teacher, engineer, artist, accountant, nurse)": 470,
+      "Clerical (for example: secretary, clerk, office manager, civil servant, bookkeeper": 3,
+      "Higher administrative (for example: banker, executive in big business, high government official, union official)": 1,
+      "Never had a job": 10,
+      "Unskilled worker (for example: labourer, porter, unskilled factory worker, cleaner)": 3,
+      "Semi-skilled worker (for example: bricklayer, bus driver, cannery worker, carpenter, sheet metal worker, baker)": 1,
+      "Service (for example: restaurant owner, police officer, waitress, barber, caretaker)": 5,
+      "JP,KG,TJ: Other": 3,
+      "Farm worker (for example: farm labourer, tractor driver)": 1
+    },
+    "financial_status": {
+      "Save money": 452,
+      "Just get by": 45
+    },
+    "social_class": {
+      "Upper middle class": 371,
+      "Lower middle class": 107,
+      "Middle class": 5,
+      "Working class": 14
+    },
+    "income_level": {
+      "7.0": 62,
+      "4.0": 62,
+      "5.0": 60,
+      "10.0": 66,
+      "6.0": 79,
+      "8.0": 87,
+      "9.0": 65,
+      "1.0": 8,
+      "3.0": 5,
+      "2.0": 3
+    },
+    "religion": {
+      "Other Christian (Evangelical/Pentecostal/Fee church/etc.)": 194,
+      "Do not belong to a denomination": 258,
+      "Roman Catholic": 22,
+      "Protestant": 18,
+      "Hindu": 1,
+      "Orthodox (Russian/Greek/etc.)": 1,
+      "Muslim": 2,
+      "Other": 1
+    },
+    "ethnicity": {
+      "US: White, non-Hispanic": 484,
+      "CA: Caucasian (White)": 1,
+      "AD: South Asian (Indian, Pakistani..)": 1,
+      "GB: English / Welsh / Scottish / Northern Irish / British": 3,
+      "AR: White": 1,
+      "ZW: Africans/Negro Black": 1,
+      "RO: Caucasian white": 1,
+      "BD: Bengali": 1,
+      "IR: Persian": 1,
+      "ID: Sundanese": 1,
+      "BR: White": 1,
+      "AU: Australian (English speaking)": 1
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "theme": "Political Science",
+  "total_users": 46,
+  "field_distribution": {
+    "gender": {
+      "Male": 30,
+      "Female": 16
+    },
+    "age": {
+      "39": 1,
+      "30": 2,
+      "29": 3,
+      "37": 2,
+      "36": 4,
+      "33": 3,
+      "44": 2,
+      "48": 1,
+      "35": 3,
+      "25": 3,
+      "26": 4,
+      "38": 4,
+      "40": 2,
+      "27": 3,
+      "43": 2,
+      "34": 2,
+      "28": 4,
+      "32": 1
+    },
+    "education": {
+      "Doctoral or equivalent (ISCED 8)": 33,
+      "Bachelor or equivalent (ISCED 6)": 2,
+      "Master or equivalent (ISCED 7)": 11
+    },
+    "country": {
+      "Germany": 4,
+      "United States": 39,
+      "Great Britain": 2,
+      "Netherlands": 1
+    },
+    "language": {
+      "English": 46
+    },
+    "marital_status": {
+      "Married": 13,
+      "Single": 33
+    },
+    "occupation": {
+      "Professional and technical (for example: doctor, teacher, engineer, artist, accountant, nurse)": 46
+    },
+    "financial_status": {
+      "Save money": 46
+    },
+    "social_class": {
+      "Upper middle class": 46
+    },
+    "income_level": {
+      "10.0": 10,
+      "9.0": 14,
+      "5.0": 4,
+      "8.0": 12,
+      "7.0": 1,
+      "4.0": 4,
+      "6.0": 1
+    },
+    "religion": {
+      "Do not belong to a denomination": 45,
+      "Muslim": 1
+    },
+    "ethnicity": {
+      "AD: Caucasian white": 5,
+      "US: White, non-Hispanic": 38,
+      "GB: English / Welsh / Scottish / Northern Irish / British": 2,
+      "AD: Arabic, Central Asian": 1
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "",
+  "gender": "__FILL__",
+  "age": "__FILL__",
+  "education": "__FILL__",
+  "country": "__FILL__",
+  "language": "__FILL__",
+  "marital_status": "__FILL__",
+  "occupation": "__FILL__",
+  "financial_status": "__FILL__",
+  "social_class": "__FILL__",
+  "income_level": "__FILL__",
+  "religion": "__FILL__",
+  "ethnicity": "__FILL__"
+}

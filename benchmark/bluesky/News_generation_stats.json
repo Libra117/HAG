@@ -1,0 +1,95 @@
+{
+  "theme": "News",
+  "total_users": 73,
+  "field_distribution": {
+    "gender": {
+      "Male": 62,
+      "Female": 11
+    },
+    "age": {
+      "26": 4,
+      "38": 7,
+      "43": 5,
+      "42": 7,
+      "39": 8,
+      "36": 5,
+      "41": 4,
+      "30": 2,
+      "35": 6,
+      "25": 4,
+      "31": 1,
+      "33": 2,
+      "37": 6,
+      "40": 2,
+      "32": 1,
+      "34": 2,
+      "44": 3,
+      "28": 1,
+      "29": 1,
+      "27": 2
+    },
+    "education": {
+      "Bachelor or equivalent (ISCED 6)": 29,
+      "Master or equivalent (ISCED 7)": 37,
+      "Doctoral or equivalent (ISCED 8)": 7
+    },
+    "country": {
+      "United States": 44,
+      "Germany": 10,
+      "Canada": 3,
+      "Ukraine": 9,
+      "Russia": 2,
+      "Kenya": 1,
+      "Japan": 1,
+      "Great Britain": 3
+    },
+    "language": {
+      "English": 52,
+      "German": 10,
+      "Ukrainian": 1,
+      "French": 7,
+      "Russian": 2,
+      "Japanese": 1
+    },
+    "marital_status": {
+      "Single": 53,
+      "Married": 20
+    },
+    "occupation": {
+      "Professional and technical (for example: doctor, teacher, engineer, artist, accountant, nurse)": 71,
+      "Higher administrative (for example: banker, executive in big business, high government official, union official)": 2
+    },
+    "financial_status": {
+      "Save money": 68,
+      "Just get by": 5
+    },
+    "social_class": {
+      "Upper middle class": 68,
+      "Lower middle class": 5
+    },
+    "income_level": {
+      "10.0": 22,
+      "9.0": 23,
+      "8.0": 12,
+      "7.0": 5,
+      "6.0": 4,
+      "4.0": 3,
+      "5.0": 4
+    },
+    "religion": {
+      "Do not belong to a denomination": 73
+    },
+    "ethnicity": {
+      "US: White, non-Hispanic": 44,
+      "GB: English / Welsh / Scottish / Northern Irish / British": 9,
+      "AD: Caucasian white": 10,
+      "CA: Caucasian (White)": 3,
+      "UA: Ukrainians": 2,
+      "GR: Caucasian white": 1,
+      "RU: Russian": 1,
+      "AM: Russian": 1,
+      "AD: East Asian (Chinese, Japanese...)": 1,
+      "NL: Caucasian white": 1
+    }
+  }
+}

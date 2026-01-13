@@ -1,0 +1,113 @@
+{
+  "theme": "GreenSky",
+  "total_users": 190,
+  "field_distribution": {
+    "gender": {
+      "Male": 130,
+      "Female": 60
+    },
+    "age": {
+      "44": 9,
+      "40": 9,
+      "39": 11,
+      "32": 13,
+      "30": 10,
+      "29": 6,
+      "33": 12,
+      "28": 10,
+      "37": 8,
+      "42": 6,
+      "34": 9,
+      "36": 6,
+      "35": 8,
+      "31": 13,
+      "26": 10,
+      "38": 7,
+      "25": 6,
+      "43": 9,
+      "41": 13,
+      "53": 1,
+      "52": 1,
+      "27": 8,
+      "51": 1,
+      "50": 1,
+      "47": 1,
+      "48": 1,
+      "46": 1
+    },
+    "education": {
+      "Master or equivalent (ISCED 7)": 87,
+      "Doctoral or equivalent (ISCED 8)": 39,
+      "Bachelor or equivalent (ISCED 6)": 62,
+      "Upper secondary education (ISCED 3)": 2
+    },
+    "country": {
+      "Germany": 15,
+      "United States": 124,
+      "Canada": 10,
+      "Kenya": 2,
+      "Northern Ireland": 1,
+      "Thailand": 2,
+      "Great Britain": 17,
+      "New Zealand": 2,
+      "Netherlands": 1,
+      "Romania": 1,
+      "Australia": 11,
+      "Andorra": 2,
+      "Indonesia": 1,
+      "Japan": 1
+    },
+    "language": {
+      "German": 7,
+      "English": 182,
+      "Dutch; Flemish": 1
+    },
+    "marital_status": {
+      "Single": 145,
+      "Married": 45
+    },
+    "occupation": {
+      "Professional and technical (for example: doctor, teacher, engineer, artist, accountant, nurse)": 184,
+      "Farm owner, farm manager": 2,
+      "Service (for example: restaurant owner, police officer, waitress, barber, caretaker)": 1,
+      "Higher administrative (for example: banker, executive in big business, high government official, union official)": 3
+    },
+    "financial_status": {
+      "Save money": 183,
+      "Just get by": 7
+    },
+    "social_class": {
+      "Upper middle class": 171,
+      "Lower middle class": 18,
+      "Working class": 1
+    },
+    "income_level": {
+      "10.0": 51,
+      "9.0": 37,
+      "8.0": 30,
+      "4.0": 16,
+      "6.0": 23,
+      "7.0": 19,
+      "5.0": 14
+    },
+    "religion": {
+      "Do not belong to a denomination": 188,
+      "Protestant": 1,
+      "Hindu": 1
+    },
+    "ethnicity": {
+      "GR: Caucasian white": 1,
+      "US: White, non-Hispanic": 122,
+      "CA: Caucasian (White)": 10,
+      "GB: English / Welsh / Scottish / Northern Irish / British": 22,
+      "AD: Caucasian white": 17,
+      "AD: East Asian (Chinese, Japanese...)": 2,
+      "NL: Caucasian white": 1,
+      "AU: Australian (English speaking)": 7,
+      "KE: Luo": 1,
+      "AU: European": 5,
+      "US: Hispanic": 1,
+      "AD: South Asian (Indian, Pakistani..)": 1
+    }
+  }
+}
