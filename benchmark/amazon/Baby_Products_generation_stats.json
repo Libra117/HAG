@@ -1,0 +1,138 @@
+{
+  "theme": "Baby_Products",
+  "total_users": 926,
+  "field_distribution": {
+    "gender": {
+      "Female": 912,
+      "Male": 14
+    },
+    "age": {
+      "42": 8,
+      "32": 73,
+      "29": 89,
+      "25": 74,
+      "30": 74,
+      "34": 98,
+      "26": 89,
+      "43": 10,
+      "31": 60,
+      "28": 71,
+      "49": 3,
+      "27": 80,
+      "37": 7,
+      "35": 9,
+      "40": 12,
+      "33": 77,
+      "52": 4,
+      "36": 15,
+      "39": 11,
+      "38": 9,
+      "67": 3,
+      "41": 10,
+      "44": 3,
+      "58": 2,
+      "54": 2,
+      "48": 1,
+      "46": 1,
+      "85": 1,
+      "51": 2,
+      "62": 1,
+      "60": 1,
+      "101": 1,
+      "55": 1,
+      "69": 1,
+      "45": 2,
+      "81": 1,
+      "70": 1,
+      "68": 1,
+      "88": 1,
+      "83": 2,
+      "73": 2,
+      "47": 1,
+      "72": 1,
+      "66": 1,
+      "79": 2,
+      "77": 1,
+      "78": 1,
+      "84": 1,
+      "99": 1,
+      "59": 1,
+      "71": 1,
+      "92": 1,
+      "64": 1
+    },
+    "education": {
+      "Bachelor or equivalent (ISCED 6)": 883,
+      "Upper secondary education (ISCED 3)": 35,
+      "Short-cycle tertiary education (ISCED 5)": 3,
+      "Doctoral or equivalent (ISCED 8)": 1,
+      "Master or equivalent (ISCED 7)": 2,
+      "Lower secondary education (ISCED 2)": 2
+    },
+    "country": {
+      "United States": 921,
+      "Mexico": 5
+    },
+    "language": {
+      "English": 921,
+      "Spanish; Castilian": 5
+    },
+    "marital_status": {
+      "Married": 913,
+      "Living together as married": 8,
+      "Single": 3,
+      "Widowed": 2
+    },
+    "occupation": {
+      "Professional and technical (for example: doctor, teacher, engineer, artist, accountant, nurse)": 851,
+      "Service (for example: restaurant owner, police officer, waitress, barber, caretaker)": 41,
+      "Clerical (for example: secretary, clerk, office manager, civil servant, bookkeeper": 3,
+      "Sales (for example: sales manager, shop owner, shop assistant, insurance agent, buyer)": 20,
+      "Farm owner, farm manager": 7,
+      "Unskilled worker (for example: labourer, porter, unskilled factory worker, cleaner)": 2,
+      "JP,KG,TJ: Other": 1,
+      "Never had a job": 1
+    },
+    "financial_status": {
+      "Save money": 894,
+      "Just get by": 23,
+      "Spend some savings and borrowed money": 2,
+      "Spent some savings and borrowed money": 7
+    },
+    "social_class": {
+      "Upper middle class": 742,
+      "Lower middle class": 178,
+      "Middle class": 3,
+      "Working class": 3
+    },
+    "income_level": {
+      "10.0": 152,
+      "9.0": 151,
+      "4.0": 118,
+      "6.0": 100,
+      "8.0": 189,
+      "5.0": 110,
+      "7.0": 104,
+      "2.0": 1,
+      "1.0": 1
+    },
+    "religion": {
+      "Do not belong to a denomination": 556,
+      "Roman Catholic": 30,
+      "Other Christian (Evangelical/Pentecostal/Fee church/etc.)": 328,
+      "Protestant": 9,
+      "Other": 2,
+      "Muslim": 1
+    },
+    "ethnicity": {
+      "US: White, non-Hispanic": 912,
+      "GT: Hispanic": 5,
+      "MX: Light brown": 1,
+      "CA: Caucasian (White)": 2,
+      "VE: Mestizo / Light brown": 1,
+      "AR: Light brown": 2,
+      "AD: Caucasian white": 2,
+      "US: Hispanic": 1
+    }
+  }
+}

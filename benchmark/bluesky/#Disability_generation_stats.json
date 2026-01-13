@@ -1,0 +1,108 @@
+{
+  "theme": "#Disability",
+  "total_users": 411,
+  "field_distribution": {
+    "gender": {
+      "Female": 361,
+      "Male": 50
+    },
+    "age": {
+      "16-24": 231,
+      "35-44": 32,
+      "25-34": 146,
+      "55+": 1,
+      "45-54": 1
+    },
+    "education": {
+      "Doctoral or equivalent (ISCED 8)": 34,
+      "Upper secondary education (ISCED 3)": 56,
+      "Bachelor or equivalent (ISCED 6)": 282,
+      "Master or equivalent (ISCED 7)": 36,
+      "Lower secondary education (ISCED 2)": 3
+    },
+    "country": {
+      "United States": 344,
+      "Great Britain": 20,
+      "Ukraine": 4,
+      "New Zealand": 7,
+      "Germany": 5,
+      "Japan": 11,
+      "Canada": 10,
+      "Australia": 5,
+      "Iran": 2,
+      "China": 1,
+      "Russia": 1,
+      "Kenya": 1
+    },
+    "language": {
+      "English": 390,
+      "French": 2,
+      "German": 5,
+      "Japanese": 11,
+      "Ukrainian": 1,
+      "Standard Chinese; Mandarin; Putonghua; Guoyu": 1,
+      "Russian": 1
+    },
+    "marital_status": {
+      "Single": 370,
+      "Married": 37,
+      "Divorced": 1,
+      "Living together as married": 3
+    },
+    "occupation": {
+      "Professional and technical (for example: doctor, teacher, engineer, artist, accountant, nurse)": 343,
+      "Farm owner, farm manager": 8,
+      "Never had a job": 57,
+      "Unskilled worker (for example: labourer, porter, unskilled factory worker, cleaner)": 3
+    },
+    "financial_status": {
+      "Save money": 110,
+      "Spent some savings and borrowed money": 8,
+      "Just get by": 267,
+      "Spent savings and borrowed money": 26
+    },
+    "social_class": {
+      "Upper middle class": 90,
+      "Working class": 74,
+      "Lower middle class": 239,
+      "Lower class": 8
+    },
+    "income_level": {
+      "10.0": 22,
+      "1.0": 17,
+      "6.0": 79,
+      "7.0": 59,
+      "5.0": 68,
+      "8.0": 14,
+      "9.0": 31,
+      "4.0": 74,
+      "3.0": 22,
+      "2.0": 25
+    },
+    "religion": {
+      "Do not belong to a denomination": 402,
+      "Protestant": 4,
+      "Other": 2,
+      "Buddhist": 1,
+      "Jew": 1,
+      "Roman Catholic": 1
+    },
+    "ethnicity": {
+      "US: White, non-Hispanic": 335,
+      "GB: English / Welsh / Scottish / Northern Irish / British": 24,
+      "AD: Caucasian white": 9,
+      "AR: Indigenous": 2,
+      "RU: North-East Asian": 11,
+      "AU: European": 5,
+      "CA: Caucasian (White)": 11,
+      "AU: Other": 2,
+      "UA: Ukrainians": 1,
+      "US: Hispanic": 3,
+      "US: Black, Non-Hispanic": 4,
+      "GB: Irish": 1,
+      "CN: Chinese": 1,
+      "RU: Russian": 1,
+      "NL: Caucasian white": 1
+    }
+  }
+}

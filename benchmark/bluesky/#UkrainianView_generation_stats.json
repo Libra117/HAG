@@ -1,0 +1,82 @@
+{
+  "theme": "#UkrainianView",
+  "total_users": 171,
+  "field_distribution": {
+    "gender": {
+      "Female": 77,
+      "Male": 94
+    },
+    "age": {
+      "27": 14,
+      "28": 28,
+      "29": 15,
+      "25": 21,
+      "30": 16,
+      "31": 12,
+      "26": 9,
+      "37": 3,
+      "33": 17,
+      "34": 14,
+      "32": 14,
+      "41": 2,
+      "39": 1,
+      "36": 2,
+      "40": 1,
+      "42": 1,
+      "49": 1
+    },
+    "education": {
+      "Bachelor or equivalent (ISCED 6)": 155,
+      "Master or equivalent (ISCED 7)": 12,
+      "Upper secondary education (ISCED 3)": 3,
+      "Doctoral or equivalent (ISCED 8)": 1
+    },
+    "country": {
+      "Ukraine": 169,
+      "Czechia": 1,
+      "United States": 1
+    },
+    "language": {
+      "Ukrainian": 162,
+      "English": 8,
+      "French": 1
+    },
+    "marital_status": {
+      "Single": 162,
+      "Married": 8,
+      "Living together as married": 1
+    },
+    "occupation": {
+      "Professional and technical (for example: doctor, teacher, engineer, artist, accountant, nurse)": 168,
+      "Farm owner, farm manager": 1,
+      "Never had a job": 2
+    },
+    "financial_status": {
+      "Just get by": 121,
+      "Save money": 38,
+      "Spent some savings and borrowed money": 9,
+      "Spent savings and borrowed money": 3
+    },
+    "social_class": {
+      "Lower middle class": 133,
+      "Working class": 24,
+      "Upper middle class": 14
+    },
+    "income_level": {
+      "5.0": 33,
+      "6.0": 40,
+      "4.0": 43,
+      "7.0": 52,
+      "8.0": 2,
+      "3.0": 1
+    },
+    "religion": {
+      "Orthodox (Russian/Greek/etc.)": 117,
+      "Do not belong to a denomination": 54
+    },
+    "ethnicity": {
+      "UA: Ukrainians": 170,
+      "US: White, non-Hispanic": 1
+    }
+  }
+}

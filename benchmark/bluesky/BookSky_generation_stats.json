@@ -1,0 +1,121 @@
+{
+  "theme": "BookSky",
+  "total_users": 275,
+  "field_distribution": {
+    "gender": {
+      "Female": 255,
+      "Male": 20
+    },
+    "age": {
+      "28": 16,
+      "25": 25,
+      "37": 8,
+      "31": 20,
+      "29": 20,
+      "26": 23,
+      "51": 3,
+      "40": 5,
+      "34": 21,
+      "43": 3,
+      "32": 32,
+      "33": 20,
+      "27": 18,
+      "30": 19,
+      "47": 1,
+      "17": 2,
+      "41": 7,
+      "35": 2,
+      "53": 1,
+      "42": 6,
+      "36": 5,
+      "54": 1,
+      "24": 2,
+      "38": 4,
+      "39": 5,
+      "44": 2,
+      "18": 1,
+      "52": 1,
+      "46": 1,
+      "20": 1
+    },
+    "education": {
+      "Bachelor or equivalent (ISCED 6)": 219,
+      "Master or equivalent (ISCED 7)": 42,
+      "Doctoral or equivalent (ISCED 8)": 9,
+      "Upper secondary education (ISCED 3)": 5
+    },
+    "country": {
+      "Great Britain": 28,
+      "United States": 229,
+      "Australia": 3,
+      "Canada": 4,
+      "Czechia": 1,
+      "Romania": 1,
+      "Japan": 3,
+      "New Zealand": 1,
+      "Northern Ireland": 1,
+      "Germany": 1,
+      "Kenya": 1,
+      "Brazil": 1,
+      "China": 1
+    },
+    "language": {
+      "English": 268,
+      "Romanian, Moldavian, Moldovan": 1,
+      "Japanese": 3,
+      "German": 1,
+      "Portuguese": 1,
+      "Mongolian": 1
+    },
+    "marital_status": {
+      "Single": 252,
+      "Married": 23
+    },
+    "occupation": {
+      "Professional and technical (for example: doctor, teacher, engineer, artist, accountant, nurse)": 269,
+      "Clerical (for example: secretary, clerk, office manager, civil servant, bookkeeper": 2,
+      "Never had a job": 3,
+      "Sales (for example: sales manager, shop owner, shop assistant, insurance agent, buyer)": 1
+    },
+    "financial_status": {
+      "Save money": 256,
+      "Just get by": 19
+    },
+    "social_class": {
+      "Upper middle class": 143,
+      "Lower middle class": 132
+    },
+    "income_level": {
+      "7.0": 68,
+      "5.0": 46,
+      "10.0": 14,
+      "6.0": 64,
+      "8.0": 16,
+      "4.0": 55,
+      "9.0": 7,
+      "2.0": 3,
+      "3.0": 2
+    },
+    "religion": {
+      "Do not belong to a denomination": 270,
+      "Roman Catholic": 2,
+      "Jew": 1,
+      "Other Christian (Evangelical/Pentecostal/Fee church/etc.)": 2
+    },
+    "ethnicity": {
+      "GB: English / Welsh / Scottish / Northern Irish / British": 27,
+      "US: White, non-Hispanic": 228,
+      "AD: Caucasian white": 3,
+      "US: Black, Non-Hispanic": 1,
+      "CA: Caucasian (White)": 4,
+      "CZ: Other": 1,
+      "RO: Caucasian white": 1,
+      "AD: East Asian (Chinese, Japanese...)": 3,
+      "AU: Australian (English speaking)": 1,
+      "GB: Irish": 3,
+      "AU: European": 1,
+      "BR: White": 1,
+      "AD: Other": 1
+    }
+  }
+}

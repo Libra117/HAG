@@ -1,0 +1,115 @@
+{
+  "theme": "Musical_Instruments",
+  "total_users": 321,
+  "field_distribution": {
+    "gender": {
+      "Male": 302,
+      "Female": 19
+    },
+    "age": {
+      "40": 12,
+      "34": 15,
+      "30": 17,
+      "41": 21,
+      "33": 8,
+      "32": 20,
+      "51": 2,
+      "36": 13,
+      "42": 14,
+      "79": 1,
+      "27": 13,
+      "44": 12,
+      "28": 12,
+      "25": 6,
+      "37": 20,
+      "102": 1,
+      "26": 15,
+      "38": 16,
+      "39": 18,
+      "29": 11,
+      "85": 1,
+      "52": 2,
+      "43": 22,
+      "35": 13,
+      "65": 1,
+      "45": 3,
+      "48": 5,
+      "46": 3,
+      "31": 8,
+      "53": 2,
+      "50": 3,
+      "47": 3,
+      "67": 1,
+      "66": 1,
+      "55": 1,
+      "54": 2,
+      "49": 1,
+      "89": 1,
+      "97": 1
+    },
+    "education": {
+      "Bachelor or equivalent (ISCED 6)": 294,
+      "Upper secondary education (ISCED 3)": 19,
+      "Short-cycle tertiary education (ISCED 5)": 2,
+      "Doctoral or equivalent (ISCED 8)": 1,
+      "Master or equivalent (ISCED 7)": 5
+    },
+    "country": {
+      "United States": 313,
+      "Brazil": 1,
+      "Mexico": 7
+    },
+    "language": {
+      "English": 313,
+      "Portuguese": 1,
+      "Spanish; Castilian": 7
+    },
+    "marital_status": {
+      "Married": 191,
+      "Single": 124,
+      "Living together as married": 5,
+      "Divorced": 1
+    },
+    "occupation": {
+      "Professional and technical (for example: doctor, teacher, engineer, artist, accountant, nurse)": 317,
+      "Skilled worker (for example: foreman, motor mechanic, printer, seamstress, tool and die maker, electrician)": 1,
+      "Sales (for example: sales manager, shop owner, shop assistant, insurance agent, buyer)": 3
+    },
+    "financial_status": {
+      "Save money": 311,
+      "Spent some savings and borrowed money": 5,
+      "Just get by": 5
+    },
+    "social_class": {
+      "Upper middle class": 240,
+      "Lower middle class": 76,
+      "Working class": 2,
+      "Middle class": 3
+    },
+    "income_level": {
+      "9.0": 73,
+      "7.0": 36,
+      "6.0": 42,
+      "10.0": 53,
+      "5.0": 38,
+      "4.0": 25,
+      "8.0": 54
+    },
+    "religion": {
+      "Other Christian (Evangelical/Pentecostal/Fee church/etc.)": 21,
+      "Do not belong to a denomination": 287,
+      "Protestant": 5,
+      "Roman Catholic": 8
+    },
+    "ethnicity": {
+      "US: White, non-Hispanic": 311,
+      "BR: White": 1,
+      "AR: Light brown": 3,
+      "GT: Hispanic": 2,
+      "AM: Armenian": 1,
+      "CA: Caucasian (White)": 1,
+      "AR: White": 1,
+      "VE: Mestizo / Light brown": 1
+    }
+  }
+}

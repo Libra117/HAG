@@ -6,7 +6,6 @@ from typing import Dict, Tuple
 
 
 MODEL_API_CONFIG: Dict[str, Tuple[str, str]] = {
-    # 可以添加更多model配置，例如：
     "gpt-4": (
         "api_key",
         "base_url"
@@ -33,14 +32,4 @@ def setup_model_api(model: str) -> None:
                 raise ValueError(f"Model '{model}' not found in config and no default available")
 
 
-def get_model_api_config(model: str) -> Tuple[str, str]:
-
-    if model in MODEL_API_CONFIG:
-        return MODEL_API_CONFIG[model]
-    else:
-        # 返回默认配置或抛出错误
-        if MODEL_API_CONFIG:
-            return next(iter(MODEL_API_CONFIG.values()))
-        else:
-            raise ValueError(f"Model '{model}' not found in config")
 

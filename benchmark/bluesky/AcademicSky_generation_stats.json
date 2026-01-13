@@ -1,0 +1,124 @@
+{
+  "theme": "AcademicSky",
+  "total_users": 352,
+  "field_distribution": {
+    "gender": {
+      "Male": 138,
+      "Female": 214
+    },
+    "age": {
+      "33": 23,
+      "40": 20,
+      "27": 22,
+      "31": 24,
+      "26": 24,
+      "30": 18,
+      "43": 20,
+      "42": 16,
+      "44": 15,
+      "36": 12,
+      "39": 8,
+      "32": 20,
+      "34": 16,
+      "29": 21,
+      "25": 25,
+      "28": 16,
+      "50": 1,
+      "68": 1,
+      "37": 15,
+      "41": 6,
+      "38": 8,
+      "47": 1,
+      "48": 2,
+      "35": 12,
+      "21": 1,
+      "53": 1,
+      "20": 1,
+      "22": 1,
+      "46": 1,
+      "54": 1
+    },
+    "education": {
+      "Bachelor or equivalent (ISCED 6)": 8,
+      "Doctoral or equivalent (ISCED 8)": 325,
+      "Master or equivalent (ISCED 7)": 19
+    },
+    "country": {
+      "Mexico": 3,
+      "Germany": 14,
+      "United States": 278,
+      "Thailand": 1,
+      "Netherlands": 2,
+      "Indonesia": 1,
+      "Great Britain": 31,
+      "Brazil": 3,
+      "Canada": 7,
+      "Ukraine": 4,
+      "New Zealand": 2,
+      "Australia": 3,
+      "Myanmar": 1,
+      "Kenya": 1,
+      "Iran": 1
+    },
+    "language": {
+      "Spanish; Castilian": 2,
+      "German": 7,
+      "English": 337,
+      "Portuguese": 3,
+      "Ukrainian": 1,
+      "French": 2
+    },
+    "marital_status": {
+      "Single": 266,
+      "Married": 86
+    },
+    "occupation": {
+      "Professional and technical (for example: doctor, teacher, engineer, artist, accountant, nurse)": 350,
+      "Never had a job": 2
+    },
+    "financial_status": {
+      "Just get by": 26,
+      "Save money": 325,
+      "Spent some savings and borrowed money": 1
+    },
+    "social_class": {
+      "Lower middle class": 27,
+      "Upper middle class": 325
+    },
+    "income_level": {
+      "6.0": 22,
+      "8.0": 79,
+      "10.0": 85,
+      "5.0": 26,
+      "7.0": 29,
+      "9.0": 78,
+      "4.0": 32,
+      "1.0": 1
+    },
+    "religion": {
+      "Roman Catholic": 2,
+      "Do not belong to a denomination": 346,
+      "Hindu": 1,
+      "Other": 1,
+      "Protestant": 1,
+      "Buddhist": 1
+    },
+    "ethnicity": {
+      "AR: Light brown": 1,
+      "AD: Caucasian white": 17,
+      "US: White, non-Hispanic": 275,
+      "NL: Caucasian white": 2,
+      "HK: Other Asian": 1,
+      "GB: English / Welsh / Scottish / Northern Irish / British": 34,
+      "BR: White": 2,
+      "CA: Caucasian (White)": 7,
+      "UA: Ukrainians": 2,
+      "MX: White": 2,
+      "AU: European": 4,
+      "BR: Brown - Moreno ou pardo": 1,
+      "MM: Bamar": 1,
+      "US: Hispanic": 1,
+      "US: Black, Non-Hispanic": 2
+    }
+  }
+}
